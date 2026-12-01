@@ -83,8 +83,7 @@ Snowflake · SQL · Power BI · DAX
 **Key insights:**
 - November 2017: **+52.4%** revenue, driven by Black Friday
 - December 2017: **−26.5%**, the post-Black Friday drop
-- In 2018, monthly growth stabilizes between −12% and +15%
-
+- January 2018: +27.4%, a rebound after December; from February to August 2018, monthly growth stays between about −12% and +15%
 ## Next steps
 - Delivery performance and customer reviews analysis
 - Customer retention analysis
