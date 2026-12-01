@@ -71,7 +71,18 @@ Snowflake · SQL · Power BI · DAX
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (Kaggle). Amounts are in Brazilian reais (R$).
 
 ## Next steps
+## Analyse de la croissance mensuelle
 
+**Ajouts :**
+- Une table `Calendrier` (DAX), reliée à `FACT_SALES[ORDER_DATE]` et marquée comme table de dates
+- Une mesure `CA mois précédent` : `CALCULATE([CA], DATEADD(Calendrier[Date], -1, MONTH))`
+- Une mesure `Croissance mensuelle %` : `DIVIDE([CA] - [CA mois précédent], [CA mois précédent])`
+- Une page « Croissance mensuelle » avec une mise en forme conditionnelle (vert = hausse, rouge = baisse)
+
+**Ce que montrent les données :**
+- Novembre 2017 : **+52,4 %** de chiffre d'affaires, l'effet Black Friday
+- Décembre 2017 : **−26,5 %**, la retombée juste après
+- En 2018, la croissance se stabilise entre −12 % et +15 % par mois
 - Monthly growth rate (%) with a calendar table
 - Delivery performance and customer reviews analysis
 - Customer retention analysis
