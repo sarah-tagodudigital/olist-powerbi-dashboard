@@ -72,6 +72,8 @@ Snowflake · SQL · Power BI · DAX
 
 ## Monthly growth analysis
 
+![Monthly growth](growth.png)
+
 **What I added:**
 - A `Calendrier` date table (DAX), linked to `FACT_SALES[ORDER_DATE]` and marked as a date table
 - `CA mois précédent` measure: `CALCULATE([CA], DATEADD(Calendrier[Date], -1, MONTH))`
